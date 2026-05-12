@@ -107,11 +107,11 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Stuzzichiamo. Tutti i diritti riservati.
           </p>
           <div className="flex gap-6">
-            <Link href="/privacy" className="text-white/40 hover:text-white/70 text-xs transition-colors">
-              Privacy Policy
-            </Link>
             <Link href="/cookie" className="text-white/40 hover:text-white/70 text-xs transition-colors">
               Cookie Policy
+            </Link>
+            <Link href="/privacy" className="text-white/40 hover:text-white/70 text-xs transition-colors">
+              Privacy Policy
             </Link>
           </div>
         </div>
